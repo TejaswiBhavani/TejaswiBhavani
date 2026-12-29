@@ -1,0 +1,24 @@
+name: Update the cards
+on:
+  schedule: [{ cron: "17 3 * * *" }]
+  workflow_dispatch:
+  push: { paths: [cards.py] }
+
+permissions:
+  contents: write
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 cards.py
+        env: { GITHUB_TOKEN: "${{ github.token }}" }
+      - name: Save them if they changed
+        run: |
+          git add cards
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update the cards"
+          git push
