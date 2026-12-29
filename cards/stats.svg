@@ -4,7 +4,7 @@
 <text x="25" y="35" class="t">Tejaswi&#x27;s GitHub Stats</text>
 <circle cx="31" cy="62" r="4" fill="#79ff97"/><text x="48" y="67">Total commits</text><text x="470" y="67" class="n e">222</text>
 <circle cx="31" cy="89" r="4" fill="#79ff97"/><text x="48" y="94">Pull requests</text><text x="470" y="94" class="n e">37</text>
-<circle cx="31" cy="116" r="4" fill="#79ff97"/><text x="48" y="121">Repositories</text><text x="470" y="121" class="n e">16</text>
+<circle cx="31" cy="116" r="4" fill="#79ff97"/><text x="48" y="121">Repositories</text><text x="470" y="121" class="n e">17</text>
 <circle cx="31" cy="143" r="4" fill="#79ff97"/><text x="48" y="148">Projects with a live demo</text><text x="470" y="148" class="n e">14</text>
 <circle cx="31" cy="170" r="4" fill="#79ff97"/><text x="48" y="175">Repositories with my commits</text><text x="470" y="175" class="n e">16</text>
 </svg>
