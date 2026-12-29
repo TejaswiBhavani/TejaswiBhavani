@@ -6,7 +6,7 @@
 
 💡 I enjoy exploring new technologies and turning ideas into practical apps that solve real-world problems.
 
-🌐 Portfolio: **https://portfolio-swart-kappa-50.vercel.app**
+🌐 Portfolio: **https://tejaswibhavani.vercel.app**
 
 ## 💻 Languages and Tools:
 
@@ -28,7 +28,7 @@
 ## 🕸️ Other Links:
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTQgOWg0djEySDR6TTYgM2EyLjMgMi4zIDAgMSAxIDAgNC42MDBhMi4zMDAgMi4zMDAgMCAwIDEgMC00LjYwMHpNMTAgOWgzLjgwMHYxLjcwMGMuNi0xIDEuOTAwLTIgMy45MDAtMiAzLjUwMCAwIDQuMzAwIDIuMjAwIDQuMzAwIDUuMzAwVjIxaC00di02LjIwMGMwLTEuNTAwLS4yLTIuOTAwLTEuOTAwLTIuOTAwLTEuODAwIDAtMi4xMDAgMS40MDAtMi4xMDAgMi44MDBWMjFoLTR6Ii8%2BPC9zdmc%2B)](https://www.linkedin.com/in/tejaswibhavanih/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-1B3FD6?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-swart-kappa-50.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-1B3FD6?style=for-the-badge&logo=vercel&logoColor=white)](https://tejaswibhavani.vercel.app)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tejaswibhavanih36@gmail.com)
 
 ## 🛠️ Complete Tech Stack:
