@@ -81,10 +81,6 @@
 
 ![Milestones](cards/trophies.svg)
 
-## ✍️ Random Dev Quote:
-
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
 ## 🔝 Top Contributed Repo:
 
 ![Top contributed repositories](cards/top-repos.svg)
