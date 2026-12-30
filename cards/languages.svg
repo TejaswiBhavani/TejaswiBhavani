@@ -2,16 +2,16 @@
 <style>text{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#c9c9c9;font-size:14px}.t{fill:#fff;font-size:18px;font-weight:600}.n{fill:#fff;font-weight:700}.e{text-anchor:end}.m{text-anchor:middle}</style>
 <rect x=".5" y=".5" width="494" height="194" rx="4.5" fill="#151515" stroke="#e4e2e2"/>
 <text x="25" y="35" class="t">Most Used Languages</text>
-<rect x="25.0" y="55" width="257.1" height="12" fill="#3178c6"/>
-<rect x="284.1" y="55" width="66.3" height="12" fill="#f1e05a"/>
-<rect x="352.4" y="55" width="45.0" height="12" fill="#4b8bbe"/>
-<rect x="399.4" y="55" width="36.5" height="12" fill="#7a8bb8"/>
-<rect x="437.9" y="55" width="21.6" height="12" fill="#e34c26"/>
-<rect x="461.5" y="55" width="6.5" height="12" fill="#b07219"/>
-<circle cx="31" cy="95" r="6" fill="#3178c6"/><text x="45" y="100">TypeScript <tspan class="n">56.2%</tspan></text>
-<circle cx="261" cy="95" r="6" fill="#f1e05a"/><text x="275" y="100">JavaScript <tspan class="n">14.8%</tspan></text>
-<circle cx="31" cy="125" r="6" fill="#4b8bbe"/><text x="45" y="130">Python <tspan class="n">10.2%</tspan></text>
-<circle cx="261" cy="125" r="6" fill="#7a8bb8"/><text x="275" y="130">PLpgSQL <tspan class="n">8.3%</tspan></text>
-<circle cx="31" cy="155" r="6" fill="#e34c26"/><text x="45" y="160">HTML <tspan class="n">5.1%</tspan></text>
-<circle cx="261" cy="155" r="6" fill="#b07219"/><text x="275" y="160">Java <tspan class="n">1.9%</tspan></text>
+<rect x="25.0" y="55" width="247.6" height="12" fill="#3178c6"/>
+<rect x="274.6" y="55" width="66.0" height="12" fill="#4b8bbe"/>
+<rect x="342.5" y="55" width="62.4" height="12" fill="#f1e05a"/>
+<rect x="406.9" y="55" width="24.2" height="12" fill="#7a8bb8"/>
+<rect x="433.1" y="55" width="23.6" height="12" fill="#e34c26"/>
+<rect x="458.7" y="55" width="9.3" height="12" fill="#b07219"/>
+<circle cx="31" cy="95" r="6" fill="#3178c6"/><text x="45" y="100">TypeScript <tspan class="n">54.6%</tspan></text>
+<circle cx="261" cy="95" r="6" fill="#4b8bbe"/><text x="275" y="100">Python <tspan class="n">14.9%</tspan></text>
+<circle cx="31" cy="125" r="6" fill="#f1e05a"/><text x="45" y="130">JavaScript <tspan class="n">14.1%</tspan></text>
+<circle cx="261" cy="125" r="6" fill="#7a8bb8"/><text x="275" y="130">PLpgSQL <tspan class="n">5.7%</tspan></text>
+<circle cx="31" cy="155" r="6" fill="#e34c26"/><text x="45" y="160">HTML <tspan class="n">5.6%</tspan></text>
+<circle cx="261" cy="155" r="6" fill="#b07219"/><text x="275" y="160">Java <tspan class="n">2.5%</tspan></text>
 </svg>
