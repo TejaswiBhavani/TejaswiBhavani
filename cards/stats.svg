@@ -2,7 +2,7 @@
 <style>text{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#c9c9c9;font-size:14px}.t{fill:#fff;font-size:18px;font-weight:600}.n{fill:#fff;font-weight:700}.e{text-anchor:end}.m{text-anchor:middle}</style>
 <rect x=".5" y=".5" width="494" height="194" rx="4.5" fill="#151515" stroke="#e4e2e2"/>
 <text x="25" y="35" class="t">Tejaswi&#x27;s GitHub Stats</text>
-<circle cx="31" cy="62" r="4" fill="#79ff97"/><text x="48" y="67">Total commits</text><text x="470" y="67" class="n e">229</text>
+<circle cx="31" cy="62" r="4" fill="#79ff97"/><text x="48" y="67">Total commits</text><text x="470" y="67" class="n e">235</text>
 <circle cx="31" cy="89" r="4" fill="#79ff97"/><text x="48" y="94">Pull requests</text><text x="470" y="94" class="n e">37</text>
 <circle cx="31" cy="116" r="4" fill="#79ff97"/><text x="48" y="121">Repositories</text><text x="470" y="121" class="n e">17</text>
 <circle cx="31" cy="143" r="4" fill="#79ff97"/><text x="48" y="148">Projects with a live demo</text><text x="470" y="148" class="n e">14</text>
